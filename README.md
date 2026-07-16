@@ -53,3 +53,33 @@
 - [Google AI Studio (API Key 발급)](https://aistudio.google.com/apikey)
 - [DroidDesk GitHub](https://github.com/orailnoor/DroidDesk)
 - [GitHub Student Benefits](https://education.github.com)
+
+---
+
+## 🪟 Windows 자동 설치기 (Batch 파일)
+
+### `setup_openmanus_windows.bat`
+
+바탕화면에 이 파일을 저장하고 **더블클릭** 하면, 단계별 대화형 메뉴가 실행됩니다.
+
+```
+ ╔══════════════════════════════════════════════════╗
+ ║       OpenManus + Gemma 4  Windows 설치기        ║
+ ╚══════════════════════════════════════════════════╝
+
+  [1]  STEP 1 : WSL2 + Ubuntu 설치  (최초 1회)
+  [2]  STEP 2 : Ubuntu 개발 도구 설치
+  [3]  STEP 3 : OpenManus 다운로드 및 라이브러리 설치
+  [4]  STEP 4 : Gemini API Key 등록
+  [5]  STEP 5 : config.toml 자동 생성
+  [6]  STEP 6 : RPM 제한 대응 .env 생성
+  ─────────────────────────────────────────────────
+  [7]  OpenManus 실행  (일반 모드)
+  [8]  OpenManus 실행  (MCP 모드)
+  [9]  OpenManus 실행  (NAS Z드라이브 마운트 + MCP)
+  ─────────────────────────────────────────────────
+  [10] MCP 설정 마법사  (GitHub / GDrive / OneDrive / NAS)
+  [11] Ubuntu WSL 터미널 열기
+```
+
+> ⚠️ **관리자 권한으로 실행** 하세요. (파일 우클릭 → "관리자 권한으로 실행")
